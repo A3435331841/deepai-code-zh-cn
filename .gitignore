@@ -38,3 +38,6 @@ copilot-instructions.md
 .idea/
 .DS_Store
 Thumbs.db
+
+# 构建产物与本地打包
+dist/
