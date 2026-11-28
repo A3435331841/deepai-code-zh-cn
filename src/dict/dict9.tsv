@@ -1,0 +1,13 @@
+Repository conventions	仓库规范
+Follow change request templates	遵循变更请求模板
+Use the repository's template for change request descriptions when available.	有可用模板时，使用仓库的变更请求描述模板。
+Wrap long lines in code blocks, tables, diffs, and file previews by default.	默认在代码块、表格、差异和文件预览中自动换行长行。
+Chat: New Without Project	对话：新建（不含项目）
+Pull Request: Copy Number	拉取请求：复制编号
+Pull Request: Copy Link or Thread ID	拉取请求：复制链接或对话 ID
+Queue: Edit Last Queued Message	队列：编辑最后一条排队消息
+models	个模型
+Theme	主题
+Fonts	字体
+Preview	预览
+Context	上下文

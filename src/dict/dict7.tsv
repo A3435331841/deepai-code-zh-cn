@@ -1,0 +1,116 @@
+Colors & themes	颜色与主题
+Color scheme	配色方案
+Create theme	新建主题
+Add theme	添加主题
+Interface	界面
+Adjust the contrast of colors and borders across the interface.	调整整个界面中颜色与边框的对比度。
+Diff colors	差异配色
+Choose colors for additions and deletions, including change counts.	选择新增和删除的颜色，包含变更计数。
+Red & green	红与绿
+Composer context	输入框上下文
+Keep branch and worktree controls below the composer after a thread starts.	对话开始后，将分支和工作树控件保留在输入框下方。
+Context window indicator	上下文窗口指示
+Show context usage and remaining capacity in the thread details menu.	在对话详情菜单中显示上下文用量和剩余容量。
+Set how wide messages and the composer can grow on large screens.	设置在大屏上消息和输入框的最大宽度。
+Panel animations	面板动画
+Set how fast panels open and close.	设置面板打开和关闭的速度。
+Typography	字体排版
+Interface font	界面字体
+Everything outside code blocks and the terminal.	代码块和终端以外的所有内容。
+Add keybinding	添加快捷键
+Navigation	导航
+Editor	编辑器
+File Picker	文件选择器
+Project Search	项目搜索
+Right Panel	右侧面板
+Sidebar	侧栏
+Chat	对话
+Find	查找
+New	新建
+Settings	设置
+Checked	检查于
+Authenticated	已认证
+Signed in.	已登录。
+Change account	切换账号
+Favorites, visibility, and ordering are saved on this device. Custom models are saved on the selected environment.	收藏、可见性和排序保存在本设备上，自定义模型保存在所选环境中。
+Disable all	全部禁用
+Add custom model	添加自定义模型
+Capture a window and attach it to your current draft.	截取窗口并附加到当前草稿。
+Turn this on to set up snapshots.	开启此项以设置快照。
+Allow agents to use the shared browser. Projects can override it.	允许智能体使用共享浏览器，项目可以覆盖此设置。
+Browser profiles	浏览器配置
+Profiles separate cookies and logins. Incognito data is cleared when the app closes.	各配置独立保存 Cookie 和登录信息，无痕数据在应用关闭时清除。
+Add profile	添加配置
+Default browser viewport	默认浏览器视口
+Tab size for you and agents. Fill fits the panel; other sizes show the device toolbar.	你和智能体的标签页尺寸。填充会适配面板，其他尺寸会显示设备工具栏。
+Fill panel	填充面板
+Default browser zoom	默认浏览器缩放
+Page zoom applied to new browser tabs.	应用于新浏览器标签页的页面缩放。
+Default browser appearance	默认浏览器外观
+The color scheme pages are told to prefer. System follows your OS setting.	告知网页优先使用的配色方案，系统表示跟随操作系统设置。
+Browser recording frame rate	浏览器录制帧率
+Maximum recording rate. 30 fps saves CPU and storage; 60 fps is smoother.	最大录制帧率。30 fps 更省 CPU 和存储，60 fps 更流畅。
+Show key presses in recordings	在录制中显示按键
+Show pressed keys and shortcuts in new recordings. Password fields are excluded.	在新录制中显示按下的按键和快捷键，密码字段除外。
+Show mouse presses in recordings	在录制中显示鼠标点击
+Highlight mouse presses and held buttons in new recordings.	在新录制中高亮鼠标点击和按住不放的按键。
+Open links in	链接打开位置
+Where links in the chat and terminal open. Hold ⌘ or Ctrl while clicking a link to open it in your default browser either way.	对话和终端中的链接在何处打开。按住 ⌘ 或 Ctrl 点击链接可始终在默认浏览器中打开。
+Your default browser	你的默认浏览器
+Auto-show floating preview	自动显示浮动预览
+Show the floating preview when an agent opens a browser or device unless the agent says otherwise.	智能体打开浏览器或设备时显示浮动预览，除非智能体另有说明。
+Devices	设备
+Device hub	设备中心
+Enable this environment to open simulators and emulators, whether they run here or on a remote device host.	允许此环境打开模拟器，无论它们运行在本机还是远程设备主机。
+Agent device access	智能体设备访问
+Allow new agent sessions in this environment to start and control local and remote devices, with required tools set up automatically.	允许此环境中的新智能体会话启动并控制本地和远程设备，所需工具会自动安装。
+Add remote machines with simulator or emulator runtimes installed, and the selected environments will connect over SSH and set up device tools automatically.	添加已安装模拟器运行时的远程机器，所选环境会通过 SSH 连接并自动配置设备工具。
+Scheduled tasks	定时任务
+New task	新建任务
+No scheduled tasks	暂无定时任务
+No tasks match this environment and project selection.	没有符合当前环境和项目筛选的任务。
+Repositories	仓库
+Keeps the default branch current when the checkout has no local changes or commits. Projects can override it.	当检出没有本地改动或提交时，保持默认分支为最新。项目可以覆盖此设置。
+Remove agent credits when merging	合并时移除智能体署名
+Remove recognized agent credit lines from GitHub merge and squash messages, keeping human co-authors. Includes auto-merge. Excludes merge queues, stack merges, and existing commits.	从 GitHub 的合并与压缩提交信息中移除可识别的智能体署名行，保留人类共同作者。包含自动合并，不包含合并队列、堆叠合并和已有提交。
+Default merge method	默认合并方式
+Pull requests start with this method. Last selected reuses whatever you chose most recently on this device.	拉取请求默认使用此方式。“上次选择”会沿用本设备最近一次的选择。
+Last selected	上次选择
+Available	可用
+Coming Soon	即将推出
+Support for Jujutsu is coming soon.	对 Jujutsu 的支持即将推出。
+Source Control Providers	版本控制提供方
+Available. Add a Bitbucket token in Settings → Source Control.	可用。请在“设置 → 版本控制”中添加 Bitbucket 令牌。
+Worktree branch naming	工作树分支命名
+Choose how new worktree branches are named from your first message.	选择如何根据首条消息命名新的工作树分支。
+Static prefix	固定前缀
+Branch prefix	分支前缀
+Worktree location	工作树位置
+Delete worktrees with deleted threads	删除对话时删除工作树
+Remove unused worktrees when active or archived threads are deleted. Worktrees with local changes are kept.	当活动或已归档的对话被删除时移除未使用的工作树，有本地改动的工作树会保留。
+Delete merged worktrees	删除已合并的工作树
+Remove worktrees whose pull request is merged and whose commits are included in the default branch.	移除拉取请求已合并且提交已包含在默认分支中的工作树。
+Delete unchanged worktrees	删除未改动的工作树
+Remove worktrees with no commits beyond the default branch.	移除没有超出默认分支提交的工作树。
+Delete saved browser captures after this many days. Older capture links will no longer open.	在此天数后删除已保存的浏览器截图，更早的截图链接将无法打开。
+Delete inactive rotated log files after this many days. Current logs are kept.	在此天数后删除不活动的滚动日志文件，当前日志会保留。
+Local environment	本地环境
+Run agents on this computer. Turn off to use DeepAI Code only with remote environments.	在本机运行智能体。关闭后 DeepAI Code 仅使用远程环境。
+Up to date	已是最新
+Network access	网络访问
+Limited to this machine.	仅限本机。
+WSL backend	WSL 后端
+Run the selected WSL distro alongside Windows. Projects remain on their current filesystem.	在 Windows 旁运行所选的 WSL 发行版，项目保留在当前文件系统中。
+Authorized clients	已授权客户端
+Revoke others	撤销其他
+Create link	创建链接
+Your online servers connect automatically when you sign in. Work keeps running there when this app disconnects.	登录后你的在线服务器会自动连接；此应用断开时，工作仍在那里继续。
+No servers added yet	尚未添加服务器
+Set up a Linux server with DeepAI Connect above. Use “Add manually” for an existing server address or pairing link.	用上方的 DeepAI Connect 设置 Linux 服务器；已有服务器地址或配对链接可选“手动添加”。
+Archived cloud chats	已归档的云端对话
+No archived cloud chats.	暂无已归档的云端对话。
+Refresh cloud archives	刷新云端归档
+Preview previous settings and drafts	预览之前的设置和草稿
+Archived threads	已归档对话
+No archived local chats	暂无已归档的本地对话
+Chats archived on connected environments will appear here. Cloud archives are listed above.	在已连接环境中归档的对话会显示在这里，云端归档列在上方。

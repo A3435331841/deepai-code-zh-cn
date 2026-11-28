@@ -1,0 +1,444 @@
+Cancel	取消
+Retry	重试
+Try again	重试
+All	全部
+Commit	提交
+Open	打开
+Binary path	可执行文件路径
+Back	返回
+Done	完成
+Remove	移除
+Settings	设置
+Actions	操作
+Close	关闭
+Default	默认
+Off	关闭
+Project settings	项目设置
+Save	保存
+Toggle account email visibility	切换账号邮箱可见性
+Branch	分支
+Could not install update	无法安装更新
+Delete	删除
+Failed to copy path	复制路径失败
+Files	文件
+Name	名称
+None	无
+Path copied	路径已复制
+Project	项目
+Pull Requests	拉取请求
+Reasoning	推理强度
+Workspace	工作区
+Advanced	高级
+Appearance	外观
+Clone failed	克隆失败
+Cloud connection	云端连接
+Command	命令
+Continue	继续
+Copy	复制
+Copy trace ID	复制追踪 ID
+Could not check for updates	无法检查更新
+Custom…	自定义…
+Dismiss	忽略
+Enter	回车
+Environments	环境
+Failed	失败
+Failed to add project	添加项目失败
+Failed to open project	打开项目失败
+Memory	内存
+Model	模型
+Projects	项目
+Push	推送
+Reload	重新加载
+Remote	远程
+Running	运行中
+Search	搜索
+Setting not saved	设置未保存
+Standard	标准
+Terminal	终端
+Thinking	思考中
+Try again from the project, or open a thread first.	请从项目中重试，或先打开一个会话。
+Try again.	请重试。
+Unable to add to chat	无法添加到对话
+Unarchive	取消归档
+Unavailable	不可用
+Accent color	强调色
+Account	账号
+Add project	添加项目
+Adds a comment	添加评论
+All environments	所有环境
+All projects	所有项目
+Approved	已批准
+Browser	浏览器
+Capture is ready	截图已就绪
+Change theme	更换主题
+Changes	变更
+Changes requested	已请求修改
+Clear	清除
+Clipboard API unavailable.	剪贴板接口不可用。
+Closed	已关闭
+Code	代码
+Copy full path	复制完整路径
+Copy path	复制路径
+Could not close tab	无法关闭标签页
+Could not create thread	无法创建会话
+Could not download update	无法下载更新
+Could not save file. Try again.	文件保存失败，请重试。
+Current	当前
+Dark	深色
+Device	设备
+Diff	差异
+Discard draft	放弃草稿
+Edit comment	编辑评论
+Environment unavailable	环境不可用
+Extra High	极高
+Failed to delete thread	删除会话失败
+Failed to rename thread	重命名会话失败
+High	高
+Host	主机
+Input	输入
+Label	标签
+Launch arguments	启动参数
+Light	浅色
+Location	位置
+Low	低
+Medium	中
+Merge	合并
+Merged	已合并
+New chat	新对话
+Next	下一步
+Next, choose your shortcut.	接下来，选择你的快捷键。
+Open chat	打开对话
+Path	路径
+Path unavailable	路径不可用
+Permissions	权限
+Plan	计划
+Process	进程
+Pull requests unavailable	拉取请求不可用
+Queued	已排队
+Ready for review	等待评审
+Reconnect	重新连接
+Refresh	刷新
+Reply	回复
+Responsive	自适应
+Runtime	运行时
+Sign in	登录
+Snapshot failed	截图失败
+Summary	摘要
+The task is in the composer — read it over, then send.	任务已在输入框中，请检查后再发送。
+This thread does not have a workspace path to copy.	此会话没有可复制的工作区路径。
+Thread ID copied	会话 ID 已复制
+Thread title cannot be empty	会话标题不能为空
+Tokens	Token
+Tools	工具
+Unable to open file	无法打开文件
+Unable to open file in browser	无法在浏览器中打开文件
+Use a different account	使用其他账号
+View current plans	查看当前套餐
+Waiting	等待中
+When	时间
+Write	写入
+(Default)	（默认）
+15m	15 分钟
+1h	1 小时
+30m	30 分钟
+5m	5 分钟
+Access token	访问令牌
+Accessibility	无障碍
+ACP Registry	ACP 注册表
+Action unavailable	操作不可用
+Active	已启用
+Add	添加
+Add to chat	添加到对话
+Added to the composer	已添加到输入框
+Agent browser access	智能体浏览器访问
+All servers	所有服务器
+Annotated preview crop	标注预览裁剪
+API token	API 令牌
+Approve	批准
+Archive	归档
+Artifacts and logs	产物与日志
+Asked in a thread	在会话中提问
+Authenticated	已通过认证
+Authored	已创建
+Automatic	自动
+Automatically pull	自动拉取
+Back to pull requests	返回拉取请求
+Backspace	退格
+Blocked on me	阻塞在我这里
+Branch copied	分支已复制
+Breakdown	明细
+Browser storage is unavailable, so the change was not kept.	浏览器存储不可用，修改未保存。
+Build	构建
+Calendar	日历
+Camera	摄像头
+Case-sensitive substring that must appear in visible document text.	必须出现在可见文档文本中的区分大小写的子串。
+Category	分类
+Change appearance	更改外观
+ChatGPT account	ChatGPT 账号
+ChatGPT sign-in couldn't finish	ChatGPT 登录未能完成
+Checked out, but not on the latest commits	已检出，但不在最新提交上
+Checked out, but the thread stayed where it was	已检出，但会话停留在原处
+Checking...	检查中…
+Checkout ready	检出完成
+Checks	检查项
+Choose a chat explicitly	明确选择对话
+Cloud sync	云端同步
+CODEX_HOME path	CODEX_HOME 路径
+Color filter	颜色筛选
+Comment	评论
+Completed	已完成
+Computer	电脑
+Configure manually	手动配置
+Connect	连接
+Contacts	联系人
+Copy code	复制代码
+Copy image	复制图片
+Copy into empty draft	复制到空白草稿
+Copy link	复制链接
+Could not add backend	无法添加后端
+Could not confirm signal	无法确认信号
+Could not load Cloud connection environments	无法加载云端连接环境
+Could not open a thread	无法打开会话
+Could not open a thread for the checkout	无法为检出打开会话
+Could not post the comment	无法发布评论
+Could not prepare the pull request checkout	无法准备拉取请求检出
+Could not save the comment	无法保存评论
+Could not save your theme	无法保存你的主题
+Could not start update download	无法开始下载更新
+Could not update pin	无法更新固定项
+Creates the worktree from the latest matching branch on origin instead of your local branch.	从远端最新匹配分支创建工作树，而不是使用本地分支。
+Cursor account usage	Cursor 账号用量
+Decline	拒绝
+Delete inactive worktrees	删除不活跃的工作树
+Delete old browser artifacts	删除旧浏览器产物
+Delete old rotated logs	删除旧的轮转日志
+Description	描述
+Desktop	桌面端
+Details	详情
+Device hosts	设备主机
+Diagnostics	诊断
+Dismiss Woke notification	忽略 Woke 通知
+Display name	显示名称
+Do not import projects	不导入项目
+Downloads	下载
+Draft	草稿
+Environment	环境
+Failed to copy PR link	复制 PR 链接失败
+Failed to copy thread ID	复制会话 ID 失败
+Failed to delete threads	删除会话失败
+Failed to un-settle thread	取消会话定格失败
+Failed to unarchive thread	取消归档会话失败
+Failed to wake thread	唤醒会话失败
+Fast Mode	快速模式
+Filter by host	按主机筛选
+Filter by involvement	按参与度筛选
+Filter by provider	按提供方筛选
+Filter by state	按状态筛选
+Freeform viewport height in CSS pixels. Required only in freeform mode.	自由视图高度（CSS 像素），仅自由模式需要。
+Freeform viewport width in CSS pixels. Required only in freeform mode.	自由视图宽度（CSS 像素），仅自由模式需要。
+Hide whitespace changes	隐藏空白变更
+Intel build on Apple Silicon	Apple Silicon 上的 Intel 版本
+Interrupt requested	已请求中断
+It’s now active.	现已启用。
+Keyboard key name such as Enter, Escape, Tab, ArrowDown, Backspace, or a single character.	键盘按键名，如 Enter、Escape、Tab、ArrowDown、Backspace，或单个字符。
+Kill	终止
+Labels	标签
+Largest shown	最大显示
+Legacy CSS selector such as button[type='submit']. Prefer locator for resilient role/text targeting.	旧式 CSS 选择器，如 button[type='submit']。建议改用 locator 以获得更稳健的角色/文本定位。
+Linked pull requests	关联的拉取请求
+Load more pull requests	加载更多拉取请求
+Loading pull request diff...	正在加载拉取请求差异…
+Loading…	加载中…
+Mark unread	标记为未读
+Max	最大
+Maximum wait in milliseconds. Defaults to 15000; maximum 60000.	最长等待毫秒数，默认 15000，最大 60000。
+Merge readiness	合并就绪度
+Message delivery unconfirmed	消息投递未确认
+Microphone	麦克风
+Mobile clients	移动客户端
+Motion	动效
+Move to project…	移动到项目…
+Narrow your search to find more pull requests.	缩小搜索范围以找到更多拉取请求。
+New project	新建项目
+New thread	新建会话
+Newest shown	最新显示
+No active thread	没有活跃会话
+No activity in this window.	此时间范围内没有活动。
+No project	无项目
+No projects yet	还没有项目
+No text generation providers available.	没有可用的文本生成提供方。
+Notifications	通知
+Oldest shown	最早显示
+Open a project to search its files.	打开项目后才能搜索其文件。
+Open diff	打开差异
+Open docs	打开文档
+Open in integrated browser	在内置浏览器中打开
+Open in system browser	在系统浏览器中打开
+Open keybindings.json	打开 keybindings.json
+Open prepared chat	打开已准备好的对话
+Open thread	打开会话
+Optional	可选
+Orientation	方向
+Output	输出
+Pairing code	配对码
+Pairing link — scan to open on another device	配对链接 —— 扫码在其他设备上打开
+Photos	照片
+Pinned	已固定
+Portrait	竖屏
+PR link copied	PR 链接已复制
+Preparing the pull request checkout...	正在准备拉取请求检出…
+Previous	上一个
+Previous DeepAI chats	之前的 DeepAI 对话
+Project grouping	项目分组
+Project title cannot be empty	项目标题不能为空
+Provider	提供方
+Publish agent activity	发布智能体活动
+Publish repository	发布仓库
+Pull request	拉取请求
+Pull request closed	拉取请求已关闭
+Pull request merged	拉取请求已合并
+Pull request scope	拉取请求范围
+Pull request video	拉取请求视频
+Pull requests breadcrumb	拉取请求导航
+Queued message is no longer queued	排队的消息已不再排队
+Read	已读
+Read only	只读
+Recently updated	最近更新
+Recording saved	录屏已保存
+Refresh provider status	刷新提供方状态
+Regenerating title	正在重新生成标题
+Relative paths require an active project.	相对路径需要活跃项目。
+Reload app	重新加载应用
+Remove project	移除项目
+Rename thread	重命名会话
+Replace	替换
+Repository	仓库
+Resume	继续
+Retry stack refresh	重试刷新技术栈
+Reviewing	评审中
+Rotate	旋转
+Route added	路由已添加
+Run interrupted	运行已中断
+Run on	运行于
+Run repeatedly after a fixed number of milliseconds.	每隔固定毫秒数重复运行。
+Run when the task's webhook URL receives a request.	当任务的 webhook URL 收到请求时运行。
+Running source control action	正在执行版本控制操作
+Samples	示例
+Screenshot unavailable	截图不可用
+Search files…	搜索文件…
+Search licenses	搜索许可证
+Search refs...	搜索引用…
+Select all	全选
+Select interval scheduling.	选择间隔调度。
+Server environment	服务器环境
+Set as default	设为默认
+Setup	初始化
+Setup Required	需要初始化
+Shadow home path	影子主目录路径
+Shortcut	快捷键
+Show more	显示更多
+Skipped	已跳过
+Smallest shown	最小显示
+SnapShots	快照
+Snooze	稍后提醒
+Sort pull requests	排序拉取请求
+Split	拆分
+Sponsored	赞助
+Stable	稳定
+Stable idempotency key to reuse when retrying this mutation.	重试此变更时可复用的稳定幂等键。
+Start from origin	从远端开始
+Stash	暂存
+Steer	引导
+Still bringing a pasted attachment into this message.	正在将粘贴的附件加入此消息。
+Stopped	已停止
+Summarize into new chat	汇总到新对话
+System	系统
+Test	测试
+Text generation	文本生成
+Text size	文字大小
+The composer is busy; try again once it is ready.	输入框正忙，请就绪后重试。
+Thread action failed	会话操作失败
+Threads	会话
+Time	时间
+Timeline	时间线
+Tokens by type	按类型统计 Token
+Totals	合计
+Try a broader search.	尝试更宽泛的搜索。
+Unable to copy recording path	无法复制录屏路径
+Unable to open browser	无法打开浏览器
+Unable to open check details	无法打开检查详情
+Unable to open keybindings file	无法打开 keybindings 文件
+Unable to reveal file	无法定位文件
+Unavailable selection	不可用的选择
+Unpin thread	取消固定会话
+Update	更新
+Usage	用量
+Use existing CLI	使用现有 CLI
+Version	版本
+Waiting for sample	等待示例
+Warning	警告
+What should we work on?	我们要做什么？
+Windows-style paths are only supported on Windows.	仅 Windows 支持 Windows 风格路径。
+Woke	Woke
+Your privacy choices	你的隐私选项
+Your servers	你的服务器
+1 for a click, 2 for a double-click, 3 for a triple-click. Defaults to 1.	单击为 1，双击为 2，三击为 3，默认 1。
+30 days	30 天
+7 days	7 天
+90 days	90 天
+3D view	3D 视图
+A background prompt could not be sent	后台提示未能发送
+A comment is anchored to the whole change, so switch to All commits to write one.	评论锚定在整个变更上，请切换到“全部提交”后再写。
+A project script that team members can import into T3 Code.	团队成员可导入到 T3 Code 的项目脚本。
+A secret the user entered through request_secret, used instead of secret. It is consumed by this save.	用户通过 request_secret 输入的密钥，用于代替 secret，保存后即被消耗。
+A walk through the diff and what to read closely.	带你通览差异以及需要重点阅读的地方。
+Abort	中止
+About	关于
+About saved history	关于已保存的历史
+Absolute filesystem path for the new worktree. Relative paths are rejected. Defaults to the server-managed worktrees directory.	新工作树的绝对路径，不接受相对路径，默认使用服务器管理的工作树目录。
+Absolute paths of files on the environment to give the page. An empty list cancels the open file picker.	提供给页面的环境文件绝对路径；空列表表示取消打开文件选择器。
+Accent	强调色
+Accent color hue	强调色色相
+Accept	接受
+Accept the pending browser dialog when true, or dismiss it when false.	为 true 时接受待处理的浏览器对话框，false 时关闭。
+Access	访问
+Accessibility data	无障碍数据
+Account name	账号名称
+Account settings	账号设置
+Account-specific Codex home. Keeps auth.json separate while sharing state from CODEX_HOME.	账号专属 Codex 主目录，单独保留 auth.json 并共享 CODEX_HOME 的状态。
+ACP provider configured	ACP 提供方已配置
+ACP provider disabled	ACP 提供方已禁用
+ACP session deleted	ACP 会话已删除
+ACP source	ACP 来源
+Action	操作
+Action failed	操作失败
+Actions are project-scoped commands you can run from the top bar or keybindings.	操作是项目范围内的命令，可从顶栏或快捷键运行。
+Actions not saved	操作未保存
+Activating installation	正在激活安装
+Add a CLIProxyAPI hub	添加 CLIProxyAPI 中枢
+Add a computer	添加电脑
+Add a project folder before continuing this chat.	继续此对话前请先添加项目文件夹。
+Add a project to start	添加项目以开始
+Add a project, and the pull requests from its repository appear here.	添加项目后，其仓库的拉取请求会显示在这里。
+Add a project, then capture the window again.	添加项目后再次截取窗口。
+Add a theme	添加主题
+Add actions declared by this checkout without editing them first.	直接添加此检出声明的操作，无需先编辑。
+Add an existing server address or pairing link	添加现有服务器地址或配对链接
+Add an optional comment...	添加可选评论…
+Add Cloud connection	添加云端连接
+Add existing project	添加现有项目
+Add files and commands · type / for commands	添加文件与命令 · 输入 / 查看命令
+Add hub	添加中枢
+Add Linux server	添加 Linux 服务器
+Add manually	手动添加
+Add project action…	添加项目操作…
+Add project starts in	项目添加起始目录
+Add provider	添加提供方
+Add the original project folder to this environment first.	请先在此环境中添加原始项目文件夹。
+Add to agent	添加到智能体
+Add to review	添加到评审
+Additional CLI arguments passed on session start.	会话启动时附加的 CLI 参数。
+Additional CLI arguments passed to codex app-server on session start.	会话启动时传给 codex app-server 的附加 CLI 参数。
+Additional CLI arguments passed to pi --mode rpc on session start.	会话启动时传给 pi --mode rpc 的附加 CLI 参数。
+Agent	智能体
+Agent computer access	智能体电脑访问

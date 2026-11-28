@@ -1,0 +1,32 @@
+Page not found	页面不存在
+This link doesn't point to a page in DeepAI Code. Go home to choose a project or start a thread.	此链接不指向 DeepAI Code 中的页面。回到主页可选择项目或开始对话。
+Remaining balance	剩余额度
+Daily allowance	每日额度
+Word wrap	自动换行
+Thread: Jump	对话：跳转到
+Thread: Next	对话：下一个
+Thread: Previous	对话：上一个
+Thread: Pin	对话：固定
+Thread: Rename	对话：重命名
+Thread: Archive	对话：归档
+Thread: Undo	对话：撤销
+Thread: Copy	对话：复制
+Thread: Fork	对话：分叉
+Composer: Branch	输入框：分支
+Composer: Dictate	输入框：语音输入
+Queue: Send First Queued Message as Steer	队列：将首条排队消息作为引导发送
+Subagents	子智能体
+Enable subagents	启用子智能体
+Make subagents available when you request them or allow delegation in your instructions. Each subagent uses its account’s usage allowance. Changes to native subagents apply on the next turn; running work continues. Registry agents may manage native subagents separately; these controls always apply to delegation through DeepAI Code.	在你请求子智能体或在指令中允许委派时启用子智能体。每个子智能体使用所属账号的用量额度。对原生子智能体的更改在下一轮生效，正在运行的工作会继续。注册表智能体可单独管理原生子智能体；这些控制项始终作用于通过 DeepAI Code 的委派。
+Allow all accounts	允许所有账号
+Includes accounts you connect later.	包含你之后连接的账号。
+Usage providers	用量提供方
+No hubs configured.	尚未配置 Hub。
+Health check interval	健康检查间隔
+Refresh provider status, versions, and models in the background. Set to 0 to disable.	在后台刷新提供方状态、版本和模型，设为 0 可禁用。
+seconds	秒
+Add host	添加主机
+Source control writer model	版本控制写入模型
+Model for source control text and branch or bookmark names. Off uses the environment's text generation model.	用于生成版本控制文本以及分支或书签名称的模型。关闭时使用环境的文本生成模型。
+Just now	刚刚
+just now	刚刚

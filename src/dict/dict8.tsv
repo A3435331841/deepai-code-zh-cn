@@ -1,0 +1,38 @@
+Command Palette: Toggle	命令面板：切换
+Editor: Open Favorite	编辑器：打开收藏项
+File Picker: Toggle	文件选择器：切换
+Project Search: Toggle	项目搜索：切换
+Right Panel: Close	右侧面板：关闭
+Right Panel: Toggle	右侧面板：切换
+Sidebar: Toggle	侧栏：切换
+Chat: Find	对话：查找
+Chat: New	对话：新建
+Chat: New Local	对话：新建本地
+Chat: Open	对话：打开
+Terminal: New	终端：新建
+Terminal: Toggle	终端：切换
+Panel: Toggle	面板：切换
+Monospace font	等宽字体
+Code blocks, diffs, file previews, and the terminal.	代码块、差异、文件预览和终端。
+Not installed	未安装
+No device hosts.	暂无设备主机。
+· Connected to DeepAI.	· 已连接到 DeepAI。
+Select this Mac's local environment in the desktop app to configure computer access. Remote environments, project overrides and other operating systems are not supported.	请在桌面应用中选择这台 Mac 的本地环境以配置电脑访问。不支持远程环境、项目级覆盖和其他操作系统。
+Version Control	版本控制
+Not available on this server: Install the GitLab command-line tool (`glab`) from https://gitlab.com/gitlab-org/cli or your package manager (for example `brew install glab`).	此服务器不可用：请从 https://gitlab.com/gitlab-org/cli 或你的包管理器安装 GitLab 命令行工具（`glab`），例如 `brew install glab`。
+Not available on this server: Install the Azure command-line tools (`az`), then enable Azure DevOps support with `az extension add --name azure-devops`.	此服务器不可用：请安装 Azure 命令行工具（`az`），然后用 `az extension add --name azure-devops` 启用 Azure DevOps 支持。
+Not available on this server: Install `fj` 0.6 or later from https://codeberg.org/forgejo-contrib/forgejo-cli and run `fj --host <server-url> auth add-token`, or install `tea` 0.16 or later from https://gitea.com/gitea/tea and run `tea login add` for each Forgejo or Gitea server.	此服务器不可用：请从 https://codeberg.org/forgejo-contrib/forgejo-cli 安装 `fj` 0.6 或更高版本并运行 `fj --host <server-url> auth add-token`；或从 https://gitea.com/gitea/tea 安装 `tea` 0.16 或更高版本，并对每个 Forgejo 或 Gitea 服务器运行 `tea login add`。
+For example, feature or feature/ produces feature/add-search. Leave empty for no prefix.	例如 feature 或 feature/ 会生成 feature/add-search。留空则不添加前缀。
+Source control writing style	版本控制写入风格
+In each project, matches recent change descriptions and change request titles.	在每个项目中匹配最近的变更描述和变更请求标题。
+Folder where new worktrees are created, on any drive, such as D:\worktrees or ~/worktrees. Existing worktrees stay where they are. Leave empty to use the application data folder.	新建工作树所在的文件夹，可在任意盘符，例如 D:\worktrees 或 ~/worktrees。已有工作树保持原位，留空则使用应用数据文件夹。
+Remove worktrees after their threads have been inactive for this many days. Branches and thread history are kept.	对话不活跃达到此天数后移除工作树，分支和对话历史会保留。
+Start Tailscale to set up HTTPS access through MagicDNS.	启动 Tailscale 以通过 MagicDNS 设置 HTTPS 访问。
+Previous project and draft preview	预览之前的项目和草稿
+Choose the old profile, then explicitly select its account storage file. Account hashes are not proof of ownership. Only selected content is copied; credentials and approval settings are excluded.	先选择旧配置，再明确选择它的账号存储文件。账号哈希不能作为所有权凭证。仅复制所选内容，凭据和批准设置不会包含在内。
+Previous DeepAI chats on this desktop	此电脑上之前的 DeepAI 对话
+Installed updates preserve previous chats automatically. You can also choose another previous DeepAI app's data folder on this computer. Import copies chats into read-only local archives; the original files stay unchanged. Nothing is uploaded or assigned to your signed-in account, and remote environments are not imported.	安装更新会自动保留之前的对话。你也可以选择此电脑上另一个旧版 DeepAI 应用的数据文件夹。导入会把对话复制为只读本地归档，原文件保持不变；不会上传或归属到你的登录账号，也不会导入远程环境。
+Archives do not run agents or tools. Open an archive to explicitly prepare a supported native session for resume. This manual import does not change sign-in credentials or settings. Imported history stays on this desktop when you sign out.	归档不会运行智能体或工具。打开归档可显式准备一个受支持的原生会话以便继续。此手动导入不会更改登录凭据或设置；退出登录后，导入的历史仍留在这台电脑上。
+Import previous DeepAI chats	导入之前的 DeepAI 对话
+Imported local history	已导入的本地历史
+Remove deletes the imported copy from this list; the original profile and upgrade backup are kept.	“移除”会从此列表删除导入的副本，原始配置和升级备份会保留。

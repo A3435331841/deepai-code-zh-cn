@@ -1,0 +1,256 @@
+Auto	自动
+Auto (default)	自动（默认）
+Go to threads	前往会话
+Go to settings	前往设置
+Go to usage	前往用量
+New chat	新对话
+Open project	打开项目
+Open project folder	打开项目文件夹
+Open folder	打开文件夹
+Open in editor	在编辑器中打开
+Open in terminal	在终端中打开
+Open in new tab	在新标签页中打开
+Open in new window	在新窗口中打开
+Copy to clipboard	复制到剪贴板
+Copy message	复制消息
+Copy response	复制回复
+Model	模型
+Reasoning	推理强度
+Effort	强度
+Speed	速度
+Mode	模式
+Plan mode	计划模式
+Act	执行
+Chat	对话
+Goal	目标
+Fast	快速
+Balanced	均衡
+Default model	默认模型
+Select model	选择模型
+Select provider	选择提供方
+Manage providers	管理提供方
+Add model	添加模型
+Remove model	移除模型
+Test connection	测试连接
+Connected	已连接
+Not connected	未连接
+Connection	连接
+Connections	连接
+Base URL	基础 URL
+API key	API 密钥
+API keys	API 密钥
+Endpoint	接口地址
+Headers	请求头
+Timeout	超时
+Proxy	代理
+Region	区域
+Workspace	工作区
+Organization	组织
+Personal	个人
+Team	团队
+Organization	组织
+Usage	用量
+Billing	账单
+Subscription	订阅
+Plan	套餐
+Upgrade	升级
+Credits	额度
+Balance	余额
+Spending	支出
+Cost	费用
+Requests	请求
+Tokens	Token
+Input tokens	输入 Token
+Output tokens	输出 Token
+Cache	缓存
+Cached	已缓存
+Rate limit	速率限制
+Resets	重置
+Reset	重置
+Refresh	刷新
+Retry	重试
+Details	详情
+Show details	显示详情
+Hide details	隐藏详情
+More info	更多信息
+Learn more	了解更多
+Read more	阅读更多
+See all	查看全部
+View all	查看全部
+Clear all	全部清除
+Delete all	全部删除
+Remove all	全部移除
+Edit	编辑
+Edited	已编辑
+Save changes	保存更改
+Unsaved changes	未保存的更改
+Discard changes	放弃更改
+Revert changes	还原更改
+Apply changes	应用更改
+Review changes	查看更改
+No changes	没有更改
+No changes yet	暂无更改
+Nothing here yet	这里还没有内容
+Nothing to show	没有可显示的内容
+Empty	空
+Empty state	空状态
+Loading files	正在加载文件
+Loading project	正在加载项目
+Loading thread	正在加载会话
+Loading messages	正在加载消息
+Loading models	正在加载模型
+Opening	正在打开
+Add folder	添加文件夹
+Add file	添加文件
+New file	新建文件
+New folder	新建文件夹
+Rename	重命名
+Delete	删除
+Duplicate	复制副本
+Reveal	显示
+Refresh	刷新
+Collapse all	全部收起
+Expand all	全部展开
+Filter	筛选
+Filters	筛选
+Sort	排序
+Sort by	排序方式
+Search	搜索
+Search in files	在文件中搜索
+Search results	搜索结果
+Match case	区分大小写
+Whole word	全词匹配
+Regular expression	正则表达式
+Replace all	全部替换
+Find	查找
+Find in files	在文件中查找
+No matches	没有匹配
+matches	个匹配
+result	个结果
+results	个结果
+of	/
+Approve	批准
+Reject	拒绝
+Approve all	全部批准
+Review	评审
+Pending review	待评审
+Comment	评论
+Comments	评论
+Add comment	添加评论
+Resolve	解决
+Resolved	已解决
+Unresolved	未解决
+Assignee	指派给
+Reviewers	评审人
+Request changes	请求修改
+Approve	批准
+Merge	合并
+Merge pull request	合并拉取请求
+Close pull request	关闭拉取请求
+Draft pull request	草稿拉取请求
+Ready for review	准备评审
+Checks	检查项
+All checks passed	所有检查已通过
+Some checks failed	部分检查失败
+Waiting for checks	等待检查
+Status	状态
+Success	成功
+Failure	失败
+Neutral	中性
+Cancelled	已取消
+Skipped	已跳过
+Started	已开始
+Finished	已完成
+Duration	耗时
+Started at	开始时间
+Finished at	结束时间
+Commit message	提交信息
+Commit changes	提交更改
+Commit all	提交全部
+Amend	修补提交
+Create branch	创建分支
+Switch branch	切换分支
+Delete branch	删除分支
+Rename branch	重命名分支
+Copied to clipboard	已复制到剪贴板
+Select a project	选择项目
+Select a folder	选择文件夹
+Select a branch	选择分支
+Select a file	选择文件
+Choose	选择
+Choose file	选择文件
+Choose folder	选择文件夹
+Choose project	选择项目
+No project selected	未选择项目
+Project not found	未找到项目
+File not found	未找到文件
+Folder not found	未找到文件夹
+Path	路径
+Working directory	工作目录
+Home directory	主目录
+Main branch	主分支
+Current branch	当前分支
+Upstream	上游
+Local	本地
+Remote	远程
+Local changes	本地更改
+Remote changes	远程更改
+Untracked	未跟踪
+Modified	已修改
+Added	已添加
+Deleted	已删除
+Renamed	已重命名
+Conflict	冲突
+Conflicts	冲突
+Stage	暂存
+Unstage	取消暂存
+Staged	已暂存
+Unstaged	未暂存
+Branch name	分支名称
+New branch	新分支
+Create	创建
+Create project	创建项目
+Create thread	创建会话
+Create environment	创建环境
+Delete project	删除项目
+Delete environment	删除环境
+Delete thread	删除会话
+Archive thread	归档会话
+Unarchive thread	取消归档会话
+Pin	固定
+Unpin	取消固定
+Pinned	已固定
+Rename	重命名
+Share	分享
+Export	导出
+Import	导入
+Download	下载
+Upload	上传
+Attach	附加
+Attach file	附加文件
+Attach image	附加图片
+Remove attachment	移除附件
+Drop files here	将文件拖到此处
+Paste or drop files	粘贴或拖放文件
+Upload file	上传文件
+Max size	最大大小
+Too large	文件过大
+Unsupported	不支持
+Supported	支持
+Allowed	允许
+Blocked	已阻止
+Access	访问
+Access denied	访问被拒绝
+Enable	启用
+Allow	允许
+Always	始终
+Never	从不
+Once	一次
+This time	仅本次
+Restart	重启
+Restart app	重启应用
+Quit	退出
+Quit app	退出应用
+Close window	关闭窗口
+Minimize	最小化
+Maximize	最大化

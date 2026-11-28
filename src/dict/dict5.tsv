@@ -1,0 +1,107 @@
+General	通用
+Integrations	集成
+Scheduled Tasks	定时任务
+Source Control	版本控制
+Storage	存储
+Restore device defaults	恢复设备默认设置
+Applying settings for	应用的设置范围
+New threads	新会话
+Default model for new threads. Projects can override it.	新会话的默认模型，项目可以覆盖。
+Default permissions for new threads. Projects can override them.	新会话的默认权限，项目可以覆盖。
+Where new threads start. Project settings can override it.	新会话的起始位置，项目设置可以覆盖。
+Current checkout	当前检出
+Submodules	子模块
+How new worktrees populate git submodules. Project settings can override it.	新工作树如何初始化 git 子模块，项目设置可以覆盖。
+Recursive	递归
+Refresh settings	刷新设置
+Sync chats	同步对话
+Back up chat history and attachments to your DeepAI account. API keys stay on this device.	将对话历史和附件备份到你的 DeepAI 账号，API 密钥保留在本机。
+What gets synced	同步内容
+Chat history	对话历史
+Open saved chats or browse read-only archives. Opening a chat does not start an agent.	打开已保存的对话或浏览只读归档。打开对话不会启动智能体。
+Cloud history	云端历史
+Restored archives	已恢复的归档
+Combine matching repositories across environments.	在不同环境中合并同名仓库。
+Project order	项目顺序
+Order of projects in the sidebar project picker and command palette.	侧栏项目选择器和命令面板中的项目排序。
+Last user message	最后一条用户消息
+Auto-resume limited threads	自动恢复受限会话
+Resume usage-limit stops at the reported reset time. Each thread can cancel its scheduled continuation.	在报告的重置时间恢复因用量限制而停止的会话，每个会话都可以取消其计划中的续跑。
+Snooze limited threads	稍后提醒受限会话
+Snooze usage-limit stops until the reported reset time. Combine with auto-resume to continue when they wake.	将因用量限制停止的会话延迟到报告的重置时间，可与自动恢复配合在唤醒后继续。
+Behavior	行为
+Thread notifications	会话通知
+System alerts when a thread finishes, fails, or needs input or approval. Applies to this device while DeepAI Code is open.	会话完成、失败或需要输入/批准时发送系统提醒，仅在 DeepAI Code 打开时对这台设备生效。
+In-app notifications	应用内通知
+Show a toast when another thread finishes, fails, or needs input or approval while this app has focus.	当本应用处于焦点状态时，其他会话完成、失败或需要输入/批准时显示浮层提示。
+Time format	时间格式
+System default follows your browser or OS clock preference.	系统默认会跟随浏览器或操作系统的时钟偏好。
+System default	系统默认
+Response streaming	响应流式输出
+Each paragraph or code block appears as soon as it is complete.	每完成一个段落或代码块就立即显示。
+Show finished paragraphs	显示已完成的段落
+Default diff file state	差异文件默认状态
+Start with files expanded or collapsed when opening diffs or a pull request's Code tab.	打开差异或拉取请求的“代码”标签页时，文件默认展开还是折叠。
+Collapsed	已折叠
+Diff layout	差异布局
+Show diffs stacked or side by side. The toggle in the diff toolbar changes this too.	以堆叠或并排方式显示差异，差异工具栏的切换按钮也会改变此设置。
+Stacked	堆叠
+Proactive panels	主动面板
+Open linked pull requests first. Otherwise, open Changes for edits to at least 3 files or 50 lines.	优先打开关联的拉取请求；否则当改动涉及至少 3 个文件或 50 行时打开“变更”。
+Show skills in slash menu	在斜杠菜单中显示技能
+Also include skills in the / command menu. Skills always appear when you type $.	同时在 / 命令菜单中包含技能，输入 $ 时技能始终显示。
+Rich text composer	富文本输入框
+Show formatted Markdown as you type.	输入时显示格式化后的 Markdown。
+Send shortcut	发送快捷键
+Choose when Enter sends a prompt or inserts a new line	选择按 Enter 是发送提示还是换行
+Follow-up behavior	追问行为
+Send follow-ups at the agent’s next supported opportunity without interrupting, or queue them until the current run finishes. Press Ctrl + Enter to do the opposite for one message.	在智能体下一次可接收时发送追问而不打断，或排队到当前运行结束。对单条消息按 Ctrl + Enter 可临时改为相反行为。
+Provider update checks	提供方更新检查
+Check installed provider CLIs for newer available versions.	检查已安装的提供方 CLI 是否有更新版本。
+Continue threads after restarts	重启后继续会话
+Automatically resume interrupted threads after an update, crash, or machine restart on the selected environments.	在所选环境上，更新、崩溃或机器重启后自动恢复被中断的会话。
+Background activity	后台活动
+Pauses probes for idle clients, locked hosts, or low power mode.	对空闲客户端、锁定的主机或低电量模式暂停探测。
+Projects & threads	项目与会话
+Confirmations	确认
+Unpin confirmation	取消固定确认
+Ask before unpinning a thread from the pinned section.	从“已固定”区域取消固定会话前询问。
+Archive confirmation	归档确认
+Require a second click on the inline archive action before a thread is archived.	归档会话前需要再次点击行内归档按钮。
+Delete confirmation	删除确认
+Ask before deleting a thread and its chat history.	删除会话及其对话历史前询问。
+Quit shortcut	退出快捷键
+Hold mode also quits on two quick presses.	“长按”模式在连续快速按两次时也会退出。
+Hold	长按
+Text generation model	文本生成模型
+Used for thread titles and other generated text on connected devices with this provider. Source control can override it.	用于会话标题及其他生成文本（在已连接此提供方的设备上），版本控制可以覆盖。
+DeepAI community	DeepAI 社区
+Share what you’re building, get help, and report bugs on Discord.	在 Discord 上分享你的作品、获取帮助并反馈问题。
+Current version of the application.	应用的当前版本。
+Up to Date	已是最新
+Update track	更新通道
+Automatically downloads stable DeepAI Code updates.	自动下载 DeepAI Code 稳定版更新。
+deepai command	deepai 命令
+Run DeepAI Code's CLI as `deepai` from any terminal.	在任意终端中以 deepai 运行 DeepAI Code 的 CLI。
+Leave empty to use "~/" when the Add Project browser opens.	留空时，打开“添加项目”浏览器会使用 “~/”。
+All providers	所有提供方
+left	剩余
+Weekly	每周
+Segment	时段
+Daily	每日
+Monthly	每月
+Hourly	每小时
+Limit	上限
+No usage data	暂无用量数据
+Usage limit	用量上限
+Resets in	重置倒计时
+Reset time	重置时间
+Reset credits	重置额度
+Credits	额度
+Remaining	剩余
+Used	已用
+Total	总计
+Average	平均
+Per request	每次请求
+Requests	请求数
+of	/

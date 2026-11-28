@@ -1,0 +1,162 @@
+across	跨
+Set whether the diff panel ignores whitespace-only edits by default.	设置差异面板默认是否忽略仅含空白的修改。
+Manage Analytics & performance and other privacy preferences for your DeepAI account. Error reporting follows your analytics preference.	管理你的 DeepAI 账号的分析与性能等隐私偏好，错误上报会遵循你的分析偏好。
+Privacy policy	隐私政策
+How DeepAI handles your information.	DeepAI 如何处理你的信息。
+View policy	查看政策
+Inspect processes, resource use, and logs on this environment.	查看此环境的进程、资源占用和日志。
+View diagnostics	查看诊断
+Open source licenses	开源许可
+Notices for dependencies, assets, and optional tools used by DeepAI Code.	DeepAI Code 所用依赖、素材和可选工具的声明。
+View licenses	查看许可
+Planning	规划
+Allow planning through /plan and the + menu. Accepting a plan returns the chat to Build mode.	通过 /plan 和 + 菜单启用规划。接受计划后对话会回到构建模式。
+Plan mode	计划模式
+Build mode	构建模式
+Build	构建
+Model	模型
+Permissions	权限
+Workspace	工作区
+Cloud sync	云端同步
+Organization	组织
+Behavior	行为
+Confirmations	确认
+Text generation	文本生成
+About	关于
+Diagnostics	诊断
+Account	账号
+Appearance	外观
+Keybindings	快捷键
+SnapShots	快照
+Providers	提供方
+Connections	连接
+Archive	归档
+Storage	存储
+Theme	主题
+Accent	强调色
+Contrast	对比度
+Glass opacity	毛玻璃透明度
+Font size	字号
+Interface font size	界面字号
+Prompt font size	输入框字号
+Code font size	代码字号
+Terminal font size	终端字号
+Font family	字体族
+Smoothing	字体平滑
+Motion	动效
+Animations	动画
+Reduce motion	减少动效
+Background	背景
+Sidebar	侧栏
+Composer	输入框
+Chat width	对话宽度
+Comfortable	宽松
+Compact	紧凑
+Send	发送
+Enter	回车
+Shift + Enter	Shift + 回车
+Command palette	命令面板
+Commands	命令
+Slash commands	斜杠命令
+Context	上下文
+Attach	附加
+Attachments	附件
+Add files	添加文件
+Add context	添加上下文
+Agent	智能体
+Provider	提供方
+Model	模型
+Thinking	思考中
+Reasoning	推理强度
+Tokens	Token
+Cost	费用
+Duration	耗时
+Stop generating	停止生成
+Regenerate	重新生成
+Edit message	编辑消息
+Copy response	复制回复
+Good response	回答有用
+Bad response	回答不佳
+Share feedback	反馈
+Report issue	报告问题
+Retry	重试
+Continue	继续
+Cancel	取消
+Always allow	始终允许
+Allow once	允许一次
+Deny	拒绝
+Permission request	权限请求
+Wants to run	想要运行
+Wants to read	想要读取
+Wants to edit	想要编辑
+Command	命令
+File	文件
+Folder	文件夹
+Path	路径
+Working directory	工作目录
+Terminal	终端
+New terminal	新建终端
+Close terminal	关闭终端
+Kill process	终止进程
+Restart	重启
+Copy output	复制输出
+Clear terminal	清空终端
+Scroll to bottom	滚动到底部
+Scroll to top	滚动到顶部
+No output	暂无输出
+Waiting for output	等待输出
+Process exited	进程已退出
+Exit code	退出码
+Signals	信号
+Files	文件
+Changed files	更改的文件
+No changes	没有更改
+Open file	打开文件
+Open folder	打开文件夹
+Reveal in file manager	在文件管理器中显示
+Copy path	复制路径
+Copy relative path	复制相对路径
+Search	搜索
+Go to file	转到文件
+Go to line	转到行
+Save	保存
+Save all	全部保存
+Revert	还原
+Format	格式化
+Preview	预览
+Edit	编辑
+Read-only	只读
+Unsaved	未保存
+Modified	已修改
+Deleted	已删除
+Renamed	已重命名
+Added	已添加
+Untracked	未跟踪
+Conflicted	冲突
+Staged	已暂存
+Pull request	拉取请求
+Pull requests	拉取请求
+Merge	合并
+Close	关闭
+Reopen	重新打开
+Review	评审
+Approve	批准
+Request changes	请求修改
+Comment	评论
+Comments	评论
+Checks	检查项
+Files changed	更改的文件
+Commits	提交
+Conversation	对话
+Timeline	时间线
+Activity	活动
+Overview	概览
+Branch	分支
+Base	基础分支
+Compare	比较
+Diff	差异
+Split	拆分
+Unified	统一视图
+Whitespace	空白
+Ignore whitespace	忽略空白
+Wrap lines	自动换行

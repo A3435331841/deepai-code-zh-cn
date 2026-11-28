@@ -1,0 +1,282 @@
+DeepAI Code	DeepAI Code
+DeepAI	DeepAI
+New tab	新标签页
+Suggested	推荐
+Search or enter a URL	搜索或输入网址
+Pull requests	拉取请求
+Toggle Sidebar	显示/隐藏侧栏
+Ask for changes, send follow-ups, or attach images	提出修改、发送追问，或附加图片
+Toggle sidebar	显示/隐藏侧栏
+Collapse sidebar	收起侧栏
+Expand sidebar	展开侧栏
+Open sidebar	打开侧栏
+Close sidebar	关闭侧栏
+Search chats	搜索对话
+Search threads	搜索会话
+Search projects	搜索项目
+New chat	新对话
+No results	没有结果
+No results found	未找到结果
+Loading	加载中
+Loading...	加载中…
+Load	加载
+Creating	创建中
+Creating...	创建中…
+Deleting	删除中
+Deleting...	删除中…
+Saving	保存中
+Saving...	保存中…
+Saved	已保存
+Copied	已复制
+Copy failed	复制失败
+Failed to copy	复制失败
+Failed to save	保存失败
+Failed to load	加载失败
+Failed to run	运行失败
+Failed to start	启动失败
+Failed to stop	停止失败
+Failed to open	打开失败
+Failed to connect	连接失败
+Failed to send	发送失败
+Failed to update	更新失败
+Failed to create	创建失败
+Failed to remove	移除失败
+Connected	已连接
+Connecting	连接中
+Connecting...	连接中…
+Disconnected	已断开
+Online	在线
+Offline	离线
+Idle	空闲
+Busy	忙碌
+Ready	就绪
+Pending	待处理
+In progress	进行中
+Success	成功
+Error	错误
+Warning	警告
+Info	信息
+Yes	是
+No	否
+OK	确定
+Apply	应用
+Reset	重置
+Restore	恢复
+Undo	撤销
+Redo	重做
+Rename	重命名
+Duplicate	复制副本
+Move	移动
+Show	显示
+Hide	隐藏
+Expand	展开
+Collapse	收起
+More	更多
+Less	收起
+Show less	收起
+Show all	显示全部
+Select	选择
+Selected	已选择
+Enable	启用
+Disable	禁用
+Enabled	已启用
+Disabled	已禁用
+On	开
+Off	关
+Enabled label	启用
+Automatic	自动
+Manual	手动
+Custom	自定义
+Default value	默认值
+Unnamed	未命名
+Untitled	未命名
+New	新建
+Recent	最近
+Latest	最新
+Earlier	更早
+Today	今天
+Yesterday	昨天
+This week	本周
+Last week	上周
+This month	本月
+Last month	上月
+Older	更早
+Files changed	变更的文件
+File	文件
+Folder	文件夹
+Folders	文件夹
+Directory	目录
+Directories	目录
+Extension	扩展
+Extensions	扩展
+Plugin	插件
+Plugins	插件
+Skills	技能
+Skill	技能
+MCP server	MCP 服务器
+MCP servers	MCP 服务器
+Providers	提供方
+Models	模型
+Agent	智能体
+Agents	智能体
+Environment	环境
+Environments	环境
+Project	项目
+Projects	项目
+Workspace	工作区
+Workspaces	工作区
+Thread	会话
+Threads	会话
+Chat	对话
+Chats	对话
+Message	消息
+Messages	消息
+Attachment	附件
+Attachments	附件
+Image	图片
+Images	图片
+File	文件
+Screenshots	截图
+Recording	录屏
+Recordings	录屏
+Terminal	终端
+Browser	浏览器
+Preview	预览
+Changes	变更
+Diff	差异
+Commits	提交
+Commit	提交
+Branch	分支
+Branches	分支
+Repository	仓库
+Remote	远程
+Pull	拉取
+Push	推送
+Fetch	获取
+Merge	合并
+Rebase	变基
+Stash	暂存
+Discard	放弃
+Revert	还原
+Checkout	检出
+Worktree	工作树
+Worktrees	工作树
+Approved	已批准
+Approvals	审批
+Permissions	权限
+Permission	权限
+Ask	询问
+Allow	允许
+Always allow	始终允许
+Deny	拒绝
+Cancelled	已取消
+Canceled	已取消
+Failed	失败
+Completed	已完成
+Running	运行中
+Finished	已完成
+Queued	排队中
+Stopped	已停止
+Interrupted	已中断
+Timeout	超时
+Timed out	已超时
+Usage	用量
+Limit	上限
+Limits	上限
+Reset in	重置倒计时
+Session	会话
+Sessions	会话
+Sign out	退出登录
+Sign in	登录
+Log in	登录
+Log out	退出登录
+Account	账号
+Profile	个人资料
+Avatar	头像
+Initials	首字母
+Name	名称
+Email	邮箱
+Password	密码
+Settings	设置
+Preferences	偏好设置
+Appearance	外观
+Theme	主题
+Themes	主题
+Light	浅色
+Dark	深色
+System	跟随系统
+Font	字体
+Font size	字号
+Text size	文字大小
+Language	语言
+Keyboard	键盘
+Keybindings	快捷键
+Shortcuts	快捷键
+Shortcut	快捷键
+Notifications	通知
+Updates	更新
+Update	更新
+Check for updates	检查更新
+Download	下载
+Install	安装
+Uninstall	卸载
+Version	版本
+About	关于
+Help	帮助
+Docs	文档
+Documentation	文档
+Support	支持
+Feedback	反馈
+Privacy	隐私
+Terms	条款
+License	许可证
+Licenses	许可证
+Advanced	高级
+Developer	开发者
+Diagnostics	诊断
+Logs	日志
+Log	日志
+Debug	调试
+Test	测试
+Tests	测试
+Enable	启用
+Feature	功能
+Features	功能
+Experimental	实验性
+Beta	测试版
+Preview	预览
+Default	默认
+Custom	自定义
+Save	保存
+Discard	放弃
+Close	关闭
+Dismiss	忽略
+Continue	继续
+Confirm	确认
+Submit	提交
+Send	发送
+Stop	停止
+Start	开始
+Start over	重新开始
+Restart	重启
+Open	打开
+Open in	在…中打开
+Open with	用…打开
+Reveal	在文件夹中显示
+Reveal in Finder	在访达中显示
+Copy	复制
+Paste	粘贴
+Cut	剪切
+Select all	全选
+Undo	撤销
+Redo	重做
+Refresh	刷新
+Reload	重新加载
+Retry	重试
+Skip	跳过
+Back	返回
+Next	下一步
+Previous	上一步
+Finish	完成
+Done	完成
+Continue	继续
